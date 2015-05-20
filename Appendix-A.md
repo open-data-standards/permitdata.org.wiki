@@ -1,3 +1,5 @@
+List of values for InspTypeMapped:
+
 | | |
 | ------ | ------ |
 |Set Backs|Rough|
