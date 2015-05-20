@@ -35,6 +35,6 @@ PassedRejectedPartialCancelledOK for Service|
 |ExtraFields|JSON|Source fields that could not logically map to one of the above fields.|
 
 
-1. See Appendix A
+1. See [Appendix A](Appendix-A)
 2. Note that only one of the dates for *ScheduledDate* or *InspectedDate* is required.  However, if both dates are available, both should be submitted.
 3. If populated after a failed inspection, usually consists of an explanation of why the inspection failed.
