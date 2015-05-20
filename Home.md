@@ -1,5 +1,5 @@
-* [Overview](#)
-* [Core Permits Dataset Requirements](#)
+* [Overview](Overview)
+* [Core Permits Dataset Requirements](Core-Permits-Dataset-Requirements)
 * [Optional Permit Status Change Dataset Requirements](#)
 * [Optional Contractor Dataset Requirements](#)
 * [Optional Inspections Dataset Requirements](#)
