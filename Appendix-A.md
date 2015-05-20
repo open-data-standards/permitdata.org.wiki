@@ -1,4 +1,4 @@
-List of values for InspTypeMapped:
+List of values for [InspTypeMapped](Optional-Inspections-Dataset-Requirements#required):
 
 | | |
 | ------ | ------ |
