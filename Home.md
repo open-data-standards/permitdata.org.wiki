@@ -19,4 +19,4 @@ For each field, a Field Name, Data Type (data format) and description is given. 
 * [Core Permits Dataset Requirements](Core-Permits-Dataset-Requirements)
 * [Optional Permit Status Change Dataset Requirements](Optional-Permit-Status-Change-Dataset-Requirements)
 * [Optional Contractor Dataset Requirements](Optional-Contractor-Dataset-Requirements)
-* [Optional Inspections Dataset Requirements](#)
+* [Optional Inspections Dataset Requirements](Optional-Inspections-Dataset-Requirements)
