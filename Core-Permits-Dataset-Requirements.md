@@ -1,5 +1,3 @@
-## Core Permits Dataset Requirements
-
 The following provides the [required](#required), [recommended](#recommended) and [optional](#optional) fields for the core permits dataset.
 
 ### Required
