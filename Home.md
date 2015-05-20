@@ -20,3 +20,4 @@ For each field, a Field Name, Data Type (data format) and description is given. 
 * [Optional Permit Status Change Dataset Requirements](Optional-Permit-Status-Change-Dataset-Requirements)
 * [Optional Contractor Dataset Requirements](Optional-Contractor-Dataset-Requirements)
 * [Optional Inspections Dataset Requirements](Optional-Inspections-Dataset-Requirements)
+* [Appendix A](Appendix-A) - List of values for InspTypeMapped
