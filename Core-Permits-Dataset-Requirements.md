@@ -5,7 +5,7 @@ The following provides the [required](#required), [recommended](#recommended) an
 |Field|DataType|Description|
 |:------ |:------ |:------ |
 |PermitNum|TEXT|Permit number|
-|Description|TEXT|Description of work permitted|
+|Description|TEXT|Detailed description of work permitted|
 |AppliedDate<sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was applied|
 |IssuedDate|TEXT (YYYY-MM-DD)|Date on which the permit was issued|
 |CompletedDate|TEXT (YYYY-MM-DD)|Date on which the permit was completed.|
