@@ -1,4 +1,10 @@
-## Building & Land Development Specification version 1.0
+# Building & Land Development Specification
+
+### Current Version 
+
+The current version of the BLDS specification is ```1.0```
+
+### Overview
 
 The following information provides a draft standard applied to permits data (building and construction) for city and county jurisdictions.  The standard was initially developed through a collective process inclusive of stakeholders (Zillow, BuildFax, Socrata, SiteCompli, Accela, CivicInsight, DriveDecisions)  within the Housing and Real Estate Sector of the Open Data Network.  It was acknowledged that a standard specific for permits as applied to the housing and real estate sector was lacking, and in order to have better structured data flowing from producer (public sector) to consumers (citizens, developers and mass consumer applications), a more defined standard was needed.  By having more structured data, the use cases for these data increase dramatically, and therefore, add more value to the data.  A draft standard was generated as a way to seed the discussion and then opened up into this forum for wider comment and contribution.
 
@@ -17,6 +23,8 @@ Note that in some cases, one of several fields is the requirement (in the case o
 This data standard was developed understanding that there are many variations across jurisdictions on how permits data is captured.  By keeping the required number of fields low, the likelihood of jurisdictions (across city and county) being able to comply with the standard increases.  Ideally, there would be a number of recommended fields that also get submitted by jurisdictions. 
 
 For each field, a Field Name, Data Type (data format) and description is given.  In the field descriptions, standardized lists for categories are also provided in some cases for which descriptions are also given.
+
+### Requirements 
 
 * [Core Permits Dataset Requirements](Core-Permits-Dataset-Requirements)
 * [Optional Permit Status Change Dataset Requirements](Optional-Permit-Status-Change-Dataset-Requirements)
