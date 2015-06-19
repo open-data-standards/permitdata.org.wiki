@@ -6,9 +6,9 @@ The following provides the [required](#required), [recommended](#recommended) an
 |:------ |:------ |:------ |
 |PermitNum|TEXT|Permit number|
 |Description|TEXT|Detailed description of work permitted|
-|AppliedDate<sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was applied|
 |IssuedDate|TEXT (YYYY-MM-DD)|Date on which the permit was issued|
-|CompletedDate|TEXT (YYYY-MM-DD)|Date on which the permit was completed.|
+|CompletedDate <sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was completed.|
+|StatusCurrent|TEXT|Raw values indicating current status of permit|
 |OriginalAddress1|TEXT|Original property street address (line 1), as stored by the jurisdiction|
 |OriginalAddress2|TEXT|Original property street address (line 2), as stored by the jurisdiction|
 |OriginalCity|TEXT|Original property city, as stored by the jurisdiction|
@@ -21,8 +21,8 @@ The following provides the [required](#required), [recommended](#recommended) an
 |Jurisdiction|TEXT|Unique ID of jurisdiction|
 |PermitClass|TEXT|Raw values indicating property type (e.g. Commercial or Residential)|
 |PermitClassMapped|TEXT|PermitClass mapped to standardized values:<ul><li>Residential (Single Family/Duplex)</li><li>Non-Residential (Commercial, Industrial, Institutional)</li></ul>|
-|StatusCurrent|TEXT|Raw values indicating current status of permit|
-|StatusCurrentMapped|TEXT|StatusCurrent mapped to standardized values: <ul><li>Application Accepted</li><li>Fees/Payment</li><li>In Review</li><li>Permit Issued</li><li>Inspection Phase</li><li>Permit Finaled</li><li>Permit Finaled with Conditions</li><li>Occupancy</li><li>Appeal</li><li>Permit</li>Cancelled</li></ul>|
+|StatusCurrentMapped|TEXT|StatusCurrent mapped to standardized values: <ul><li>Application Accepted</li><li>Fees/Payment</li><li>In Review</li><li>Permit Issued</li><li>Inspection Phase</li><li>Permit Finaled</li><li>Permit Finaled with Conditions</li><li>Occupancy</li><li>Appeal</li><li>Permit Cancelled</li></ul>|
+|AppliedDate|TEXT (YYYY-MM-DD)|Date on which the permit was applied|
 |WorkClass|TEXT|Raw values indicating whether a property is new or existing|
 |WorkClassMapped|TEXT|WorkClass mapped to standardized values:<ul><li>New</li><li>Existing</li></ul>|
 |PermitType|TEXT|Raw values indicating type of permit in abbreviated/shorthand format|
@@ -75,5 +75,5 @@ The following provides the [required](#required), [recommended](#recommended) an
 |ContractorZip|TEXT|Contractor zip|
 |ContractorEmail|TEXT|Contractor email address|
 
-1. Note that only one of the dates for AppliedDate, IssuedDate or CompletedDate is required.  However, if all dates are available, all should be submitted.
+1. Either ```CompletedDate``` or ```StatusCurrent``` must be provided. If both are available, both should be provided. 
 2. Ideally there should be no login.  Users should be able to click on the link and be taken straight to all the online information regarding the permit.
