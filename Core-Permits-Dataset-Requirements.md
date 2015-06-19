@@ -7,7 +7,7 @@ The following provides the [required](#required), [recommended](#recommended) an
 |PermitNum|TEXT|Permit number|
 |Description|TEXT|Detailed description of work permitted|
 |IssuedDate|TEXT (YYYY-MM-DD)|Date on which the permit was issued|
-|CompletedDate <sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was completed.|
+|CompletedDate<sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was completed.|
 |StatusCurrent|TEXT|Raw values indicating current status of permit|
 |OriginalAddress1|TEXT|Original property street address (line 1), as stored by the jurisdiction|
 |OriginalAddress2|TEXT|Original property street address (line 2), as stored by the jurisdiction|
