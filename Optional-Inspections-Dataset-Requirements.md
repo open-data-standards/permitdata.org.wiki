@@ -8,8 +8,7 @@ Inspections data overall is optional.  If Inspections data exists, then the foll
 |InspType|TEXT|Raw values indicating type of inspection in abbreviated/shorthand|
 |InspTypeMapped <sup>1</sup>|TEXT|InspType mapped to standardized values.|
 |Result|TEXT|Raw values indicating result of inspection|
-|ResultMapped|TEXT|Result mapped to standardized values:
-PassedRejectedPartialCancelledOK for Service|
+|ResultMapped|TEXT|Result mapped to standardized values:<ul><li>Passed</li><li>Rejected</li><li>Partial</li><li>Cancelled</li><li>OK for Service</li></ul>|
 |ScheduledDate <sup>2</sup>|TEXT (YYYY-MM-DD)|Date scheduled for inspection|
 |InspectedDate|TEXT (YYYY-MM-DD)|Actual date inspected|
 
