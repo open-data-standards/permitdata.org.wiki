@@ -34,7 +34,7 @@ The following provides the [required](#required), [recommended](#recommended) an
 |Latitude|NUMERIC|Latitude of property in decimal format using geographic coordinates|
 |Longitude|NUMERIC|Longitude of property in decimal format using geographic coordinates|
 |EstProjectCost|NUMERIC|Estimated value of the project.|
-|Housing Units|INTEGER|Number of household units for a given building|
+|HousingUnits|INTEGER|Number of household units for a given building|
 |PIN|TEXT|Parcel Identification Number|
 |ContractorCompanyName|TEXT|Primary company name of the contractor|
 |ContractorTrade|TEXT|Raw values indicating contractor trade|
