@@ -6,9 +6,10 @@ The following provides the [required](#required), [recommended](#recommended) an
 |:------ |:------ |:------ |
 |PermitNum|TEXT|Permit number|
 |Description|TEXT|Detailed description of work permitted|
-|IssuedDate|TEXT (YYYY-MM-DD)|Date on which the permit was issued|
-|CompletedDate<sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was completed.|
-|StatusCurrent<sup>1</sup>|TEXT|Raw values indicating current status of permit|
+|AppliedDate<sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was applied|
+|IssuedDate<sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was issued|
+|CompletedDate<sup>2</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was completed.|
+|StatusCurrent<sup>2</sup>|TEXT|Raw values indicating current status of permit|
 |OriginalAddress1|TEXT|Original property street address (line 1), as stored by the jurisdiction|
 |OriginalAddress2|TEXT|Original property street address (line 2), as stored by the jurisdiction|
 |OriginalCity|TEXT|Original property city, as stored by the jurisdiction|
@@ -22,7 +23,6 @@ The following provides the [required](#required), [recommended](#recommended) an
 |PermitClass|TEXT|Raw values indicating property type (e.g. Commercial or Residential)|
 |PermitClassMapped|TEXT|PermitClass mapped to standardized values:<ul><li>Residential (Single Family/Duplex)</li><li>Non-Residential (Commercial, Industrial, Institutional)</li></ul>|
 |StatusCurrentMapped|TEXT|StatusCurrent mapped to standardized values: <ul><li>Application Accepted</li><li>Fees/Payment</li><li>In Review</li><li>Permit Issued</li><li>Inspection Phase</li><li>Permit Finaled</li><li>Permit Finaled with Conditions</li><li>Occupancy</li><li>Appeal</li><li>Permit Cancelled</li></ul>|
-|AppliedDate|TEXT (YYYY-MM-DD)|Date on which the permit was applied|
 |WorkClass|TEXT|Raw values indicating whether a property is new or existing|
 |WorkClassMapped|TEXT|WorkClass mapped to standardized values:<ul><li>New</li><li>Existing</li></ul>|
 |PermitType|TEXT|Raw values indicating type of permit in abbreviated/shorthand format|
@@ -30,7 +30,7 @@ The following provides the [required](#required), [recommended](#recommended) an
 |PermitTypeDesc|TEXT|Longer description of permit type|
 |StatusDate|TEXT (YYYY-MM-DD)|Indicates the last time a permit was updated in the jurisdiction’s database|
 |TotalSqFt|INTEGER|Total square footage relevant to the permit|
-|Link|TEXT|This field should provide a web URL to where the permit data is hosted online.<sup>2</sup>|
+|Link|TEXT|This field should provide a web URL to where the permit data is hosted online.<sup>3</sup>|
 |Latitude|NUMERIC|Latitude of property in decimal format using geographic coordinates|
 |Longitude|NUMERIC|Longitude of property in decimal format using geographic coordinates|
 |EstProjectCost|NUMERIC|Estimated value of the project.|
@@ -74,6 +74,6 @@ The following provides the [required](#required), [recommended](#recommended) an
 |ContractorState|TEXT|Contractor state|
 |ContractorZip|TEXT|Contractor zip|
 |ContractorEmail|TEXT|Contractor email address|
-
-1. Either ```CompletedDate``` or ```StatusCurrent``` must be provided. If both are available, both should be provided. 
-2. Ideally there should be no login.  Users should be able to click on the link and be taken straight to all the online information regarding the permit.
+1. Either of ```AppliedDate``` or ```IssuedDate``` is required. If both are available, both should be provided. 
+2. Either of ```CompletedDate``` or ```StatusCurrent``` must be provided. If both are available, both should be provided. 
+3. Ideally there should be no login.  Users should be able to click on the link and be taken straight to all the online information regarding the permit.
