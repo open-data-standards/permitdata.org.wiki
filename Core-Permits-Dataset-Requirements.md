@@ -6,12 +6,12 @@ The following provides the [required](#required), [recommended](#recommended) an
 |:------ |:------ |:------ |
 |PermitNum|TEXT|Permit number|
 |Description|TEXT|Detailed description of work permitted|
-|AppliedDate <sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was applied|
-|IssuedDate <sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was issued|
-|CompletedDate <sup>2</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was completed.|
-|StatusCurrent <sup>2</sup>|TEXT|Raw values indicating current status of permit|
+|AppliedDate<sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was applied|
+|IssuedDate<sup>1</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was issued|
+|CompletedDate<sup>2</sup>|TEXT (YYYY-MM-DD)|Date on which the permit was completed.|
+|StatusCurrent<sup>2</sup>|TEXT|Raw values indicating current status of permit|
 |OriginalAddress1|TEXT|Original property street address (line 1), as stored by the jurisdiction|
-|OriginalAddress2 <sup>3</sup>|TEXT|Original property street address (line 2), as stored by the jurisdiction|
+|OriginalAddress2<sup>3</sup>|TEXT|Original property street address (line 2), as stored by the jurisdiction|
 |OriginalCity|TEXT|Original property city, as stored by the jurisdiction|
 |OriginalState|TEXT|Original property state, as stored by the jurisdiction|
 |OriginalZip|TEXT|Original property zip code, as stored by the jurisdiction|
@@ -30,7 +30,7 @@ The following provides the [required](#required), [recommended](#recommended) an
 |PermitTypeDesc|TEXT|Longer description of permit type|
 |StatusDate|TEXT (YYYY-MM-DD)|Indicates the last time a permit was updated in the jurisdiction’s database|
 |TotalSqFt|INTEGER|Total square footage relevant to the permit|
-|Link|TEXT|This field should provide a web URL to where the permit data is hosted online. <sup>4</sup>|
+|Link|TEXT|This field should provide a web URL to where the permit data is hosted online.<sup>4</sup>|
 |Latitude|NUMERIC|Latitude of property in decimal format using geographic coordinates|
 |Longitude|NUMERIC|Longitude of property in decimal format using geographic coordinates|
 |EstProjectCost|NUMERIC|Estimated value of the project.|
