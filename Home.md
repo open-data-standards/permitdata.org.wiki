@@ -2,7 +2,7 @@
 
 ### Current Version 
 
-The current version is ```1.1```
+The current version is ```1.2```
 
 ### Overview
 
