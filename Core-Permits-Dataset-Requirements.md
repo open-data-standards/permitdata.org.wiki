@@ -35,7 +35,7 @@ The following provides the [required](#required), [recommended](#recommended) an
 |Longitude|NUMERIC|Longitude of property in decimal format using geographic coordinates|
 |EstProjectCost|NUMERIC|Estimated value of the project.|
 |HousingUnits|INTEGER|Number of household units for a given building|
-|PIN|TEXT|Parcel Identification Number|
+|PIN|TEXT|Primary unique identifier for a land parcel within a jurisdiction used for tax assessment purposes. The identifier may be colloquially referred to as assessor's ID, tax ID, parcel number, etc.|
 |ContractorCompanyName|TEXT|Primary company name of the contractor|
 |ContractorTrade|TEXT|Raw values indicating contractor trade|
 |ContractorTradeMapped|TEXT|Trade mapped to standardized values:<ul><li>General</li><li>Electrical</li><li>Mechanical</li><li>Plumbing</li><li>Architecture</li><li>Engineering</li><li>Masonry</li><li>Sign</li><li>Tent</li></ul>|
